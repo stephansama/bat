@@ -1,5 +1,7 @@
 #!/usr/bin/env sh
 
+# https://github.com/catppuccin/bat?tab=readme-ov-file#usage
+
 wget -P "./themes" https://github.com/catppuccin/bat/raw/main/themes/Catppuccin%20Latte.tmTheme
 wget -P "./themes" https://github.com/catppuccin/bat/raw/main/themes/Catppuccin%20Frappe.tmTheme
 wget -P "./themes" https://github.com/catppuccin/bat/raw/main/themes/Catppuccin%20Macchiato.tmTheme
